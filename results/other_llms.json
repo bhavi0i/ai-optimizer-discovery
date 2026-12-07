@@ -1,0 +1,383 @@
+{
+ "tuning": {
+  "ChatGPT: Nesterov + restart": {
+   "kw": {},
+   "c": 1.0,
+   "score": 2.792020584442627,
+   "success": [
+    1.0,
+    1.0,
+    0.2
+   ],
+   "uf": false
+  },
+  "ChatGPT: Nesterov + restart (sign fixed)": {
+   "kw": {},
+   "c": 1.0,
+   "score": 1.8081004186330654,
+   "success": [
+    1.0,
+    1.0,
+    0.8
+   ],
+   "uf": false
+  },
+  "ChatGPT: RMSProp-style scaling": {
+   "kw": {
+    "eta": "c"
+   },
+   "c": 0.21544346900318823,
+   "score": 2.7928790421431864,
+   "success": [
+    0.8,
+    0.8,
+    0.0
+   ],
+   "uf": true
+  },
+  "Gemini: BB step + momentum": {
+   "kw": {
+    "beta": 0.5
+   },
+   "c": 0.004641588833612777,
+   "score": 2.5146166116036444,
+   "success": [
+    1.0,
+    1.0,
+    0.8
+   ],
+   "uf": false
+  },
+  "Gemini: cosine-gated momentum": {
+   "kw": {
+    "beta": 0.99
+   },
+   "c": 0.46415888336127775,
+   "score": 1.9302330356752533,
+   "success": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "uf": false
+  },
+  "Gemini: diagonal secant scaling": {
+   "kw": {
+    "beta": 0.5,
+    "eta": "c"
+   },
+   "c": 0.46415888336127775,
+   "score": 2.2215473251853752,
+   "success": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "uf": true
+  }
+ },
+ "test": {
+  "Rotated Quadratic-10D (k=1000)": {
+   "best_baseline": "Nesterov",
+   "baseline_median": 473.0,
+   "SEC-AAM (Claude)": {
+    "success": 1.0,
+    "median_iters": 209.5
+   },
+   "ChatGPT: Nesterov + restart": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 5117.0,
+    "ratio": 10.818181818181818,
+    "ci95": [
+     10.784543325526933,
+     10.832
+    ]
+   },
+   "ChatGPT: Nesterov + restart (sign fixed)": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 263.0,
+    "ratio": 0.5560253699788583,
+    "ci95": [
+     0.5080160320641283,
+     0.6188235294117647
+    ]
+   },
+   "ChatGPT: RMSProp-style scaling": {
+    "success": 0.0,
+    "diverged": 0.0,
+    "median_iters": 20000.0,
+    "ratio": 42.28329809725159,
+    "ci95": [
+     39.8406374501992,
+     46.8384074941452
+    ]
+   },
+   "Gemini: BB step + momentum": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 1504.0,
+    "ratio": 3.1797040169133193,
+    "ci95": [
+     2.923826274876282,
+     3.288032454361055
+    ]
+   },
+   "Gemini: cosine-gated momentum": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 343.0,
+    "ratio": 0.7251585623678647,
+    "ci95": [
+     0.6889077872063202,
+     0.7941507311586051
+    ]
+   },
+   "Gemini: diagonal secant scaling": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 1495.5,
+    "ratio": 3.1617336152219875,
+    "ci95": [
+     2.567460864916488,
+     3.805298144107262
+    ]
+   }
+  },
+  "Rosenbrock-6D": {
+   "best_baseline": "Nesterov",
+   "baseline_median": 1783.5,
+   "SEC-AAM (Claude)": {
+    "success": 0.9,
+    "median_iters": 411.0
+   },
+   "ChatGPT: Nesterov + restart": {
+    "success": 0.0,
+    "diverged": 0.0,
+    "median_iters": 20000.0,
+    "ratio": 11.2139052425007,
+    "ci95": [
+     1.8188432157148053,
+     12.206286237412268
+    ]
+   },
+   "ChatGPT: Nesterov + restart (sign fixed)": {
+    "success": 0.9,
+    "diverged": 0.0,
+    "median_iters": 170.0,
+    "ratio": 0.09531819456125595,
+    "ci95": [
+     0.01541438238980168,
+     0.1359780135144563
+    ]
+   },
+   "ChatGPT: RMSProp-style scaling": {
+    "success": 0.0,
+    "diverged": 0.0,
+    "median_iters": 20000.0,
+    "ratio": 11.2139052425007,
+    "ci95": [
+     1.8188432157148053,
+     12.307692307692308
+    ]
+   },
+   "Gemini: BB step + momentum": {
+    "success": 0.6333333333333333,
+    "diverged": 0.1,
+    "median_iters": 6893.0,
+    "ratio": 3.8648724418278664,
+    "ci95": [
+     0.6310476536922517,
+     10.819583446037328
+    ]
+   },
+   "Gemini: cosine-gated momentum": {
+    "success": 0.9,
+    "diverged": 0.0,
+    "median_iters": 401.0,
+    "ratio": 0.22483880011213905,
+    "ci95": [
+     0.035919246192754745,
+     0.25744934445768775
+    ]
+   },
+   "Gemini: diagonal secant scaling": {
+    "success": 0.0,
+    "diverged": 1.0,
+    "median_iters": 20000.0,
+    "ratio": 11.2139052425007,
+    "ci95": [
+     1.8188432157148053,
+     12.206286237412268
+    ]
+   }
+  },
+  "Himmelblau-2D": {
+   "best_baseline": "Momentum",
+   "baseline_median": 27.0,
+   "SEC-AAM (Claude)": {
+    "success": 1.0,
+    "median_iters": 31.0
+   },
+   "ChatGPT: Nesterov + restart": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 30.0,
+    "ratio": 1.1111111111111112,
+    "ci95": [
+     0.6850366876310273,
+     1.2307692307692308
+    ]
+   },
+   "ChatGPT: Nesterov + restart (sign fixed)": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 14.0,
+    "ratio": 0.5185185185185185,
+    "ci95": [
+     0.42592592592592593,
+     0.5833726415094335
+    ]
+   },
+   "ChatGPT: RMSProp-style scaling": {
+    "success": 0.5,
+    "diverged": 0.0,
+    "median_iters": 10023.5,
+    "ratio": 371.24074074074076,
+    "ci95": [
+     0.6923076923076923,
+     769.2307692307693
+    ]
+   },
+   "Gemini: BB step + momentum": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 34.0,
+    "ratio": 1.2592592592592593,
+    "ci95": [
+     1.1481481481481481,
+     1.490566037735849
+    ]
+   },
+   "Gemini: cosine-gated momentum": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 41.0,
+    "ratio": 1.5185185185185186,
+    "ci95": [
+     1.0726948051948053,
+     2.185185185185185
+    ]
+   },
+   "Gemini: diagonal secant scaling": {
+    "success": 0.0,
+    "diverged": 1.0,
+    "median_iters": 20000.0,
+    "ratio": 740.7407407407408,
+    "ci95": [
+     714.2857142857143,
+     769.2307692307693
+    ]
+   }
+  },
+  "Logistic-Reg-10D": {
+   "best_baseline": "Momentum",
+   "baseline_median": 67.5,
+   "SEC-AAM (Claude)": {
+    "success": 1.0,
+    "median_iters": 68.0
+   },
+   "ChatGPT: Nesterov + restart": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 311.5,
+    "ratio": 4.614814814814815,
+    "ci95": [
+     4.419354838709677,
+     4.816901408450704
+    ]
+   },
+   "ChatGPT: Nesterov + restart (sign fixed)": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 61.0,
+    "ratio": 0.9037037037037037,
+    "ci95": [
+     0.8356164383561644,
+     0.9609375
+    ]
+   },
+   "ChatGPT: RMSProp-style scaling": {
+    "success": 0.0,
+    "diverged": 0.0,
+    "median_iters": 20000.0,
+    "ratio": 296.2962962962963,
+    "ci95": [
+     273.972602739726,
+     320.0
+    ]
+   },
+   "Gemini: BB step + momentum": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 76.0,
+    "ratio": 1.125925925925926,
+    "ci95": [
+     0.971830985915493,
+     1.2125984251968505
+    ]
+   },
+   "Gemini: cosine-gated momentum": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 123.0,
+    "ratio": 1.8222222222222222,
+    "ci95": [
+     1.625,
+     2.09375
+    ]
+   },
+   "Gemini: diagonal secant scaling": {
+    "success": 1.0,
+    "diverged": 0.0,
+    "median_iters": 52.0,
+    "ratio": 0.7703703703703704,
+    "ci95": [
+     0.6805555555555556,
+     0.859375
+    ]
+   }
+  }
+ },
+ "secaam_vs_restart": {
+  "Rotated Quadratic-10D (k=1000)": {
+   "ratio": 0.7965779467680608,
+   "ci95": [
+    0.7319377858599218,
+    0.8481781376518218
+   ]
+  },
+  "Rosenbrock-6D": {
+   "ratio": 2.4176470588235293,
+   "ci95": [
+    1.774793388429752,
+    2.4911242603550297
+   ]
+  },
+  "Himmelblau-2D": {
+   "ratio": 2.2142857142857144,
+   "ci95": [
+    1.6538461538461537,
+    5.107142857142857
+   ]
+  },
+  "Logistic-Reg-10D": {
+   "ratio": 1.1147540983606556,
+   "ci95": [
+    1.0819672131147542,
+    1.1833333333333333
+   ]
+  }
+ }
+}

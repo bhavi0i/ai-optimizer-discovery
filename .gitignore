@@ -1,0 +1,9 @@
+Presentation_Script.md
+QA_prep.md
+.DS_Store
+__pycache__/
+*.pyc
+Presenter_Guide.pdf
+AI_Optimizer_Discovery_with_notes.pptx
+code/speaker_notes.json
+.private/

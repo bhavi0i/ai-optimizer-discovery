@@ -1,0 +1,72 @@
+{
+ "Quadratic-2D (k=4)": {
+  "adaptive beta": {
+   "success": 1.0,
+   "median": 21.0
+  },
+  "fixed beta": {
+   "success": 1.0,
+   "median": 1416.0
+  }
+ },
+ "Ill-cond Quadratic-2D (k=100)": {
+  "adaptive beta": {
+   "success": 1.0,
+   "median": 53.0
+  },
+  "fixed beta": {
+   "success": 1.0,
+   "median": 1081.0
+  }
+ },
+ "Rosenbrock-2D": {
+  "adaptive beta": {
+   "success": 1.0,
+   "median": 288.0
+  },
+  "fixed beta": {
+   "success": 0.3333333333333333,
+   "median": 20000.0
+  }
+ },
+ "Rotated Quadratic-10D (k=1000)": {
+  "adaptive beta": {
+   "success": 1.0,
+   "median": 244.0
+  },
+  "fixed beta": {
+   "success": 1.0,
+   "median": 1675.0
+  }
+ },
+ "Rosenbrock-6D": {
+  "adaptive beta": {
+   "success": 0.8333333333333334,
+   "median": 466.0
+  },
+  "fixed beta": {
+   "success": 0.43333333333333335,
+   "median": 20000.0
+  }
+ },
+ "Himmelblau-2D": {
+  "adaptive beta": {
+   "success": 1.0,
+   "median": 42.0
+  },
+  "fixed beta": {
+   "success": 1.0,
+   "median": 1275.0
+  }
+ },
+ "Logistic-Reg-10D": {
+  "adaptive beta": {
+   "success": 1.0,
+   "median": 118.0
+  },
+  "fixed beta": {
+   "success": 1.0,
+   "median": 1743.0
+  }
+ }
+}
